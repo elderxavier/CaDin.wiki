@@ -1,7 +1,7 @@
 Welcome to the CaDin wiki!
 ##    Projeto da disciplina Paradigmas de Programação
 
-                                              ********Gestão Financeira Pessoal********
+                               ********Gestão Financeira Pessoal********
 
 
 ### Participantes:
