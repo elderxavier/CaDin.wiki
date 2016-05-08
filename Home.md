@@ -9,7 +9,7 @@ Ronald Scapin Filho (Líder)
 
 Alexandro Soares
 
-Elder Sérgio Xavier
+[Elder Sérgio Chico Xavier](https://github.com/elderxavier)
 
 Henrique Alexandrino Pires Paes
 
