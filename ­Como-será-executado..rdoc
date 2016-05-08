@@ -1,0 +1,8 @@
+Para o desenvolvimento do projeto, utilizaremos HTML5, CSS3,
+JavaScript e PHP. O HTML5, CSS3 e JavaScript serão utilizados para que o
+front­end do projeto seja desenvolvido, criaremos uma plataforma de fácil
+manuseio e que seja acessível para os leigos, com pouquíssimas
+instruções o usuário consegue desenvolver controle de suas receitas e
+despesas. O PHP será utilizado para o back­end, criando o banco de dados
+para que sejam criados os gráficos e planilhas propostos para o futuro do
+projeto.
